@@ -1,4 +1,4 @@
-# Mamlakat Al-Haiba · مملكة الهيبة ✈️
+# Mamlakat Al-Haiba · مملكة الهيبة
 
 The website of **Mamlakat Al-Haiba**, a travel and tourism agency in Baghdad. Visitors explore tours, hotels, flights and offers, then send a booking request directly to the agency.
 
