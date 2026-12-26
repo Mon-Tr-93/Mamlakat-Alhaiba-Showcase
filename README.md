@@ -25,6 +25,11 @@ Built together with [Mustafa Ali](https://github.com/MustafaAli-it).
 
 <img src="preview-mobile.png" alt="Mamlakat Al-Haiba on a phone" width="300">
 
+## Team
+
+- [Montr](https://github.com/Mon-Tr-93)
+- [Mustafa Ali](https://github.com/MustafaAli-it)
+
 ## Built with
 
 HTML · CSS · JavaScript · Firebase (Firestore and Authentication). Hosted on [MobServe](https://github.com/Mon-Tr-93/MobServe-Showcase).
