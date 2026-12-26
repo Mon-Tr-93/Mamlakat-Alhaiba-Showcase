@@ -8,11 +8,12 @@ The website of **Mamlakat Al-Haiba**, a travel and tourism agency in Baghdad. Vi
 
 ## Pages
 
-- **Home.** A cinematic intro with a background video, followed by featured destinations.
+- **Home.** A boarding pass that shows featured destinations and starts a flight search, followed by the cheapest fares from Baghdad.
 - **Tours and programs.** Trips inside Iraq and abroad, with ready-made travel programs.
 - **Hotels and offers.** Hotel listings and current discounts.
 - **Flights.** A flight request form, plus a daily price board that updates every morning.
 - **Booking.** Send a booking or an inquiry, and check your existing bookings.
+- **Light and dark themes.** Switch with a sun-and-moon toggle.
 - **About and contact.** The agency's story and every way to reach it.
 
 ## For the agency
