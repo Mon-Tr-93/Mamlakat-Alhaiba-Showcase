@@ -4,7 +4,7 @@ The website of **Mamlakat Al-Haiba**, a travel and tourism agency in Baghdad. Vi
 
 Built together with [Mustafa Ali](https://github.com/MustafaAli-it).
 
-[Open the live site](https://mamlakat.mobserver.dev)
+[Open the live site](https://mamlakat.montrx.net)
 
 ![Mamlakat Al-Haiba on desktop](preview.png)
 
